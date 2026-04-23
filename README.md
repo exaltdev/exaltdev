@@ -1,4 +1,9 @@
-## Hi there 👋
+## exaltdev
+
+Systems level software engineer. Interested in operating systems architecture, networking, and general low level concepts in computing.
+
+I'm currently working on a file descriptor abstraction library called Pesma.
+
 
 <!--
 **exaltdev/exaltdev** is a ✨ _special_ ✨ repository because its `README.md` (this file) appears on your GitHub profile.
